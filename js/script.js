@@ -142,7 +142,7 @@ const staggerGrids = document.querySelectorAll(
 
 staggerGrids.forEach((grid) => {
   grid.querySelectorAll(".reveal").forEach((item, index) => {
-    item.style.setProperty("--reveal-delay", `${index * 90}ms`);
+    item.style.setProperty("--reveal-delay", `${(index % 3) * 90}ms`);
   });
 });
 
