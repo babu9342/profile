@@ -1,0 +1,60 @@
+.grid {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.card {
+  padding: 1.35rem;
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.85rem;
+}
+
+.iconBox {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  background: rgba(168, 85, 247, 0.16);
+  border: 1px solid rgba(168, 85, 247, 0.32);
+  color: var(--cyan);
+}
+
+.metric {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--pink);
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(236, 72, 153, 0.12);
+  border: 1px solid rgba(236, 72, 153, 0.28);
+}
+
+.card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--cyan);
+  margin-bottom: 0.45rem;
+}
+
+.desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+@media (min-width: 720px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,99 @@
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.blocks {
+  display: grid;
+  gap: 1rem;
+}
+
+.blockCard {
+  padding: 1.25rem 1.35rem;
+}
+
+.blockHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.45rem;
+}
+
+.iconBox {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  background: rgba(168, 85, 247, 0.16);
+  border: 1px solid rgba(168, 85, 247, 0.3);
+  color: var(--cyan);
+}
+
+.blockCard h3 {
+  font-size: 1.04rem;
+  font-weight: 700;
+}
+
+.blockCard p {
+  font-size: 0.93rem;
+  color: var(--text-secondary);
+}
+
+.miniFlow {
+  padding: 0.85rem 1.15rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+  color: var(--cyan);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.statCard {
+  padding: 1.65rem 1.25rem;
+  text-align: center;
+}
+
+.statValue {
+  font-size: clamp(2rem, 3.5vw, 2.65rem);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  background: var(--gradient-accent);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  line-height: 1.15;
+}
+
+.statLabel {
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.statNote {
+  margin-top: 0.2rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}

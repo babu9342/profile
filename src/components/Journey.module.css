@@ -1,0 +1,81 @@
+.timeline {
+  position: relative;
+  display: grid;
+  gap: 1.25rem;
+  padding-left: 2.1rem;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 0.5rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 2px;
+  background: linear-gradient(180deg, var(--purple), var(--pink), var(--cyan));
+}
+
+.item {
+  position: relative;
+  padding: 1.35rem 1.45rem;
+}
+
+.dot {
+  position: absolute;
+  left: -2.02rem;
+  top: 1.55rem;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--cyan);
+  border: 2px solid var(--bg);
+  box-shadow: 0 0 14px rgba(34, 211, 238, 0.75);
+}
+
+.topRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.badge {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #ffffff;
+  padding: 0.2rem 0.62rem;
+  border-radius: 999px;
+  background: rgba(168, 85, 247, 0.24);
+  border: 1px solid rgba(168, 85, 247, 0.4);
+}
+
+.period {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+  color: var(--cyan);
+  font-weight: 600;
+}
+
+.item h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+.org {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.45rem;
+}
+
+.org span {
+  color: var(--pink);
+}
+
+.desc {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
